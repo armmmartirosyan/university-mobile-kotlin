@@ -23,6 +23,7 @@
     <string name="email_label">էլ․ փոստ՝</string>
 
     <string name="open_help">ԲԱՑԵԼ ՕԳՆՈՒԹՅՈՒՆԸ</string>
+    <string name="open_compose">ԲԱՑԵԼ COMPOSE ԷԿՐԱՆԸ</string>
 
     <string name="fill_name_and_email">Լրացրեք անունը և էլ․ փոստը</string>
     <string name="save_error">Պահպանման սխալ</string>

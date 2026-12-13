@@ -29,6 +29,9 @@
         <activity
             android:name=".DetailsActivity"
             android:exported="false" />
+        <activity
+            android:name=".ProfileComposeActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

@@ -116,6 +116,13 @@
             android:layout_marginTop="@dimen/item_spacing"
             android:text="@string/open_help" />
 
+        <Button
+            android:id="@+id/openComposeButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/item_spacing"
+            android:text="@string/open_compose" />
+
         <!-- height 0dp + weight 1: the list takes all the space left below
              the form. ListView scrolls by itself, so no ScrollView is needed. -->
         <ListView

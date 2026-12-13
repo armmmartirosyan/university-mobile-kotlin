@@ -49,6 +49,7 @@ class MainActivity : AppCompatActivity() {
         val emailInput = findViewById<EditText>(R.id.emailInput)
         val resultText = findViewById<TextView>(R.id.resultText)
         val helpButton = findViewById<Button>(R.id.helpButton)
+        val openComposeButton = findViewById<Button>(R.id.openComposeButton)
         val listView = findViewById<ListView>(R.id.customersListView)
 
         // Creating the helper does not open or create the database yet;
@@ -112,6 +113,12 @@ class MainActivity : AppCompatActivity() {
 
         helpButton.setOnClickListener {
             val intent = Intent(this, HelpActivity::class.java)
+            startActivity(intent)
+        }
+
+        // The Compose screen is opened with a normal Intent, like any XML screen.
+        openComposeButton.setOnClickListener {
+            val intent = Intent(this, ProfileComposeActivity::class.java)
             startActivity(intent)
         }
     }
